@@ -1,5 +1,5 @@
 es:
-  title: Localización
+  title: Dónde es
   center: Centro de innovación Las Naves
   address: Calle Joan Verdeguer, 16-24.<br>46024, Valencia
   info_bike: Puedes llegar <strong>en bici</strong> o en alguno de los siguientes <strong>autobuses 4, 19, 30, 92</strong>.
@@ -8,7 +8,7 @@ es:
   button_map: Ver mapa más grande
 
 en:
-  title: Location
+  title: Where is it
   center: Las Naves Innovation Center
   address: Calle Joan Verdeguer, 16-24.<br>46024, Valencia
   info_bike: You can get there <strong>by bike</strong> or by one of the following <strong>buses 4, 19, 30, 92</strong>.
@@ -17,7 +17,7 @@ en:
   button_map: See bigger map
 
 ca:
-  title: Localització
+  title: On és
   center: Centre d'innovació Las Naves
   address: Carrer Joan Verdeguer, 16-24.<br>46024, València
   info_bike: Pots arribar <strong>amb bici</strong> oa algun dels següents <strong>autobusos 4, 19, 30, 92</strong>.

@@ -54,7 +54,7 @@ es:
       label: Patrocinadores
     location:
       link: "#location"
-      label: Localización
+      label: Dónde es
   main:
     subtitle: Un evento gratuito y de acceso libre
     date: 23 Mayo 2026
@@ -161,7 +161,7 @@ en:
       label: Sponsors
     location:
       link: "#location"
-      label: Location
+      label: Where is it
   main:
     subtitle: Free event and free access
     date: May 23rd 2026
@@ -267,7 +267,7 @@ ca:
       label: Patrocinadors
     location:
       link: "#location"
-      label: Localització
+      label: On és
   main:
     subtitle: Un esdeveniment gratuït i d'accés lliure
     date: 23 Maig 2026

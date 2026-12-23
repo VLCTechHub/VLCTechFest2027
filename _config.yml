@@ -43,10 +43,10 @@ navigation:
   - agenda
   - workshops
   - speakers
-  - about
   - sponsors
   - communities
-  # - location
+  - about
+  - location
 locale:
   es: es_ES
   en: en_US
