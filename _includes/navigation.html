@@ -1,3 +1,9 @@
+{%- comment -%} Anchors point to the home page when the current page is a subpage. {%- endcomment -%}
+{%- if page.ref == "index" -%}
+  {%- assign home_url = "" -%}
+{%- else -%}
+  {%- assign home_url = page.lang | prepend: "/" | append: "/" | prepend: site.baseurl -%}
+{%- endif -%}
 <nav class="site-nav">
   <a href="#" class="menu-icon">
     <svg viewBox="0 0 18 15">
@@ -10,11 +16,12 @@
     <div>
       <ul class="sections">
         {%- for item in site.navigation -%}
+          {%- assign link = site.data.t[page.lang].navigation[item].link -%}
           <li>
-            {%- if site.data.t[page.lang].navigation[item].link contains 'http'  -%}
-              <a target="_blank" href="{{ site.data.t[page.lang].navigation[item].link }}">{{ site.data.t[page.lang].navigation[item].label }}</a>
+            {%- if link contains 'http'  -%}
+              <a target="_blank" href="{{ link }}">{{ site.data.t[page.lang].navigation[item].label }}</a>
             {%- else -%}
-              <a href="{{ site.data.t[page.lang].navigation[item].link }}">{{ site.data.t[page.lang].navigation[item].label }}</a>
+              <a href="{{ link | prepend: home_url }}">{{ site.data.t[page.lang].navigation[item].label }}</a>
             {%- endif -%}
           </li>
         {%- endfor -%}
