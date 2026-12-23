@@ -39,14 +39,11 @@ path:
   company_images: /images/companies/
   community_images: /images/communities/
 navigation:
-  - about
   # - cfp
   - agenda
   - workshops
   - speakers
-  - principles
-  - faq
-  - coc
+  - about
   - sponsors
   - communities
   # - location
