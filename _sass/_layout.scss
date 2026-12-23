@@ -332,7 +332,7 @@ footer a:hover {
   background-position: left bottom;
   background-repeat: no-repeat;
   background-size: cover;
-  background-color: var(--purple);
+  background-color: var(--brand-primary);
   color: white;
   text-align: center;
   padding: 30px 0;
@@ -381,7 +381,7 @@ footer a:hover {
  * Header
  */
 .site-header {
-  background-color: var(--pink);
+  background-color: var(--brand-secondary);
   // Positioning context for the mobile navigation icon
   position: relative;
   .site-nav {
@@ -417,7 +417,7 @@ footer a:hover {
           &:hover {
             border: none;
             svg path {
-              fill: var(--pink);
+              fill: var(--brand-secondary);
             }
             &.youtube {
               background-color: white;
@@ -428,10 +428,10 @@ footer a:hover {
           }
         }
         &.active {
-          border-bottom: 2px dotted var(--blue);
+          border-bottom: 2px dotted var(--brand-tertiary);
         }
         &:hover {
-          border-bottom: 2px solid var(--blue);
+          border-bottom: 2px solid var(--brand-tertiary);
         }
       }
     }
@@ -447,7 +447,7 @@ footer a:hover {
       display: none;
     }
     .site-nav {
-      background-color: var(--pink);
+      background-color: var(--brand-secondary);
       width: auto;
       .trigger > div {
         display: grid;
@@ -521,8 +521,16 @@ footer a:hover {
   --blue: #003aff;
   --purple: #4c008c;
   --pink: #c9197c;
+  --yellow: #ddbc24;
+  --intense_pink: #d82e81;
   --green: #10ffb3;
   --navy: #101D49;
+
+  /* Brand roles: set the colors to test here. Rules use only these four. */
+  --brand-primary: var(--intense_pink);
+  --brand-secondary: var(--yellow);
+  --brand-tertiary: var(--blue);
+  --brand-quaternary: var(--navy);
   --primaryFont: "Roboto", sans-serif;
   --textFont: "Montserrat", sans-serif;
   --slabFont: "Roboto Slab", serif;
@@ -540,41 +548,41 @@ body {
 .section-white {
   --backgroundColor: var(--white);
   --textColor: var(--black);
-  --primaryColor: var(--pink);
+  --primaryColor: var(--brand-secondary);
   --primaryTextColor: var(--backgroundColor);
-  --secondaryColor: var(--blue);
+  --secondaryColor: var(--brand-tertiary);
   --secondaryTextColor: var(--backgroundColor);
 }
 .section-blue {
-  --backgroundColor: var(--blue);
+  --backgroundColor: var(--brand-tertiary);
   --textColor: var(--white);
-  --primaryColor: var(--pink);
+  --primaryColor: var(--brand-secondary);
   --primaryTextColor: var(--white);
   --secondaryColor: var(--green);
   --secondaryTextColor: var(--white);
 }
 .section-navy {
-  --backgroundColor: var(--navy);
+  --backgroundColor: var(--brand-quaternary);
   --textColor: var(--white);
-  --primaryColor: var(--pink);
+  --primaryColor: var(--brand-secondary);
   --primaryTextColor: var(--white);
   --secondaryColor: var(--green);
   --secondaryTextColor: var(--white);
 }
 .section-purple, .section-main {
-  --backgroundColor: var(--purple);
+  --backgroundColor: var(--brand-primary);
   --textColor: var(--white);
-  --primaryColor: var(--pink);
+  --primaryColor: var(--brand-secondary);
   --primaryTextColor: var(--white);
-  --secondaryColor: var(--blue);
+  --secondaryColor: var(--brand-tertiary);
   --secondaryTextColor: var(--white);
 }
 .section-pink {
-  --backgroundColor: var(--pink);
+  --backgroundColor: var(--brand-secondary);
   --textColor: var(--white);
   --primaryColor: var(--white);
-  --primaryTextColor: var(--pink);
-  --secondaryColor: var(--blue);
+  --primaryTextColor: var(--brand-secondary);
+  --secondaryColor: var(--brand-tertiary);
   --secondaryTextColor: var(--white);
 }
 .section-pink a:not(.button) {
@@ -690,9 +698,9 @@ section {
     }
     &.secondary {
       background-color: var(--green);
-      color: var(--blue);
+      color: var(--brand-tertiary);
       &:hover {
-        background-color: var(--blue);
+        background-color: var(--brand-tertiary);
         color: var(--green);
       }
     }
@@ -710,7 +718,7 @@ section {
 ul.sessions {
   > li {
     > p {
-      background-color: var(--pink);
+      background-color: var(--brand-secondary);
       color: var(--white);
       font-family: var(--slabFont);
       font-size: 1.8em;
@@ -721,7 +729,7 @@ ul.sessions {
       z-index: 2;
       &.workshop-time {
         background-color: var(--white);
-        color: var(--pink);
+        color: var(--brand-secondary);
       }
     }
     > ul {
@@ -739,7 +747,7 @@ ul.sessions {
           }
         }
         &.workshops {
-          background-color: var(--pink);
+          background-color: var(--brand-secondary);
           color: white;
           .title {
             color: var(--white);
@@ -1010,7 +1018,7 @@ ul.speakers {
       box-sizing: border-box;
       text-align: center;
       padding: 0.5em;
-      color: var(--pink);
+      color: var(--brand-secondary);
       font-weight: 500;
       font-size: 1.1em;
       p {
@@ -1053,14 +1061,14 @@ ul.speakers {
             &:hover {
               .icon {
                 svg {
-                  fill: var(--blue);
+                  fill: var(--brand-tertiary);
                 }
               }
             }
             .icon {
               svg {
                 width: 1em;
-                fill: var(--pink);
+                fill: var(--brand-secondary);
                 opacity: 0.6;
               }
             }
@@ -1267,7 +1275,7 @@ $card-shadow: 0 6px 10px rgba(0, 0, 0, 0.125);
       h2 {
         margin: 0;
         padding: 20px;
-        background-color: var(--purple);
+        background-color: var(--brand-primary);
         color: var(--white);
         font-weight: 700;
         min-height: 60px;
