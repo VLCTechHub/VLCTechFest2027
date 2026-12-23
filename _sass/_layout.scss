@@ -429,6 +429,18 @@ footer a:hover {
   background-color: var(--brand-secondary);
   // Positioning context for the mobile navigation icon
   position: relative;
+  .header-logo {
+    position: absolute;
+    // Same offset as the design: 508px left of the page center, 15px from the edge on narrow screens
+    left: max(#{$spacing-unit / 2}, calc(50% - 508px));
+    top: 11px;
+    z-index: 1;
+    line-height: 0;
+    svg {
+      height: 28px;
+      width: auto;
+    }
+  }
   .site-nav {
     color: black;
     width: 100%;
