@@ -525,12 +525,19 @@ footer a:hover {
   --intense_pink: #d82e81;
   --green: #10ffb3;
   --navy: #101D49;
+  --lemon: #ebff72;
+  --magenta: #de6cc4;
+  --turquoise: #75cbac;
+  --orange: #ef8011;
+  --plum: #492a4a;
+  --mustard: #b79e22;
+  --lavender: #b39cda;
 
   /* Brand roles: set the colors to test here. Rules use only these four. */
-  --brand-primary: var(--intense_pink);
-  --brand-secondary: var(--yellow);
-  --brand-tertiary: var(--blue);
-  --brand-quaternary: var(--navy);
+  --brand-primary: var(--orange);
+  --brand-secondary: var(--turquoise);
+  --brand-tertiary: var(--plum);
+  --brand-quaternary: var(--orange);
   --primaryFont: "Roboto", sans-serif;
   --textFont: "Montserrat", sans-serif;
   --slabFont: "Roboto Slab", serif;
