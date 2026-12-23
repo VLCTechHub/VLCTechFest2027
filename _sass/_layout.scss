@@ -1293,3 +1293,39 @@ $card-shadow: 0 6px 10px rgba(0, 0, 0, 0.125);
   margin-top: 0.5em;
   margin-bottom: 0;
 }
+
+#sessions, #workshops {
+  .timetable-scroll {
+    overflow-x: auto;
+  }
+  .timetable {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    th, td {
+      border: 1px solid var(--textColor);
+      padding: 0.6em;
+      text-align: left;
+      vertical-align: top;
+    }
+    thead th {
+      background-color: var(--primaryColor);
+      color: var(--primaryTextColor);
+    }
+    tbody th {
+      white-space: nowrap;
+    }
+    .title {
+      font-weight: 500;
+      margin: 0 0 0.3em;
+    }
+    .speaker {
+      display: block;
+      font-size: 0.9em;
+    }
+    .plenary {
+      text-align: center;
+      font-weight: 500;
+    }
+  }
+}

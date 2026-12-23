@@ -1,0 +1,46 @@
+{%- assign summary = site.data.t[page.lang].sessions_summary -%}
+{%- assign all_sessions = site.data.sessions -%}
+{%- assign time_slots = all_sessions | group_by: "startTime" -%}
+{%- comment -%} Columns are the rooms of parallel sessions. Single sessions (breaks, opening) span all columns. {%- endcomment -%}
+{%- assign rooms = "" | split: "" -%}
+{%- for slot in time_slots -%}
+  {%- if slot.items.size > 1 -%}
+    {%- assign slot_rooms = slot.items | map: "room" -%}
+    {%- assign rooms = rooms | concat: slot_rooms -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign rooms = rooms | uniq -%}
+<div class="timetable-scroll">
+  <table class="timetable">
+    <thead>
+      <tr>
+        <th scope="col">{{ summary.time }}</th>
+        {%- for room in rooms -%}
+          <th scope="col">{{ room }}</th>
+        {%- endfor -%}
+      </tr>
+    </thead>
+    <tbody>
+      {%- for slot in time_slots -%}
+        <tr>
+          <th scope="row">{{ slot.name }} - {{ slot.items.first.endTime }}</th>
+          {%- if slot.items.size == 1 -%}
+            <td class="plenary" colspan="{{ rooms.size }}">{{ slot.items.first.title }}</td>
+          {%- else -%}
+            {%- for room in rooms -%}
+              {%- assign session = slot.items | where: "room", room | first -%}
+              <td>
+                {%- if session -%}
+                  <p class="title">{{ session.title }}</p>
+                  {%- for speaker in session.speaker -%}
+                    <span class="speaker">{{ speaker.name }}</span>
+                  {%- endfor -%}
+                {%- endif -%}
+              </td>
+            {%- endfor -%}
+          {%- endif -%}
+        </tr>
+      {%- endfor -%}
+    </tbody>
+  </table>
+</div>

@@ -1,0 +1,34 @@
+{%- assign summary = site.data.t[page.lang].sessions_summary -%}
+{%- assign time_slots = site.data.workshops | group_by: "startTime" -%}
+{%- comment -%} Columns are the rooms of the workshops. A room without a workshop in a time slot stays empty. {%- endcomment -%}
+{%- assign rooms = site.data.workshops | map: "room" | uniq -%}
+<div class="timetable-scroll">
+  <table class="timetable">
+    <thead>
+      <tr>
+        <th scope="col">{{ summary.time }}</th>
+        {%- for room in rooms -%}
+          <th scope="col">{{ room }}</th>
+        {%- endfor -%}
+      </tr>
+    </thead>
+    <tbody>
+      {%- for slot in time_slots -%}
+        <tr>
+          <th scope="row">{{ slot.name }} - {{ slot.items.first.endTime }}</th>
+          {%- for room in rooms -%}
+            {%- assign workshop = slot.items | where: "room", room | first -%}
+            <td>
+              {%- if workshop -%}
+                <p class="title">{{ workshop.title }}</p>
+                {%- for speaker in workshop.speaker -%}
+                  <span class="speaker">{{ speaker.name }}</span>
+                {%- endfor -%}
+              {%- endif -%}
+            </td>
+          {%- endfor -%}
+        </tr>
+      {%- endfor -%}
+    </tbody>
+  </table>
+</div>

@@ -81,6 +81,8 @@ es:
   sessions:
     title: Agenda
     link: "#sessions"
+  sessions_summary:
+    time: Hora
   workshops:
     title: Talleres
   restoration:
@@ -184,6 +186,8 @@ en:
       button: Encourage another person
   sessions:
     title: Schedule
+  sessions_summary:
+    time: Time
   workshops:
     title: Workshops
   restoration:
@@ -287,6 +291,8 @@ ca:
       button: Anima a altra persona
   sessions:
     title: Agenda
+  sessions_summary:
+    time: Hora
   workshops:
     title: Tallers
   restoration:

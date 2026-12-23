@@ -1,7 +1,10 @@
 {%- assign sessions = site.data.t[page.lang].sessions -%}
 <section id="sessions">
-  <div class="container">
+  <div class="container -big">
     <h1>{{ sessions.title }}</h1>
+    {%- include sections/sessions-summary.html -%}
+  </div>
+  <div class="container">
     <ul class="sessions">
       {% assign time = "" %}
         {%- for session in site.data.sessions -%}
