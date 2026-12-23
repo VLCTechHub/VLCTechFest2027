@@ -283,6 +283,24 @@ footer a:hover {
   @extend .section-pink;
 }
 
+#openspace {
+  .date {
+    color: var(--white);
+    strong {
+      color: var(--white);
+      font-size: 20px;
+      font-weight: 900;
+    }
+    span {
+      font-size: 16px;
+    }
+  }
+  .details strong {
+    color: var(--white);
+    font-weight: 700;
+  }
+}
+
 #restoration {
   @extend .section-white;
 }
@@ -354,6 +372,33 @@ footer a:hover {
           font-size: 1.3em;
           margin-bottom: 0px;
         }
+      }
+    }
+    > p.date {
+      font-family: "Moul", serif;
+      font-size: 40px;
+      line-height: 1.5;
+    }
+    > p.subtitle {
+      font-family: "Bilbo Swash Caps", cursive;
+      font-size: 28px;
+      line-height: 1.5;
+    }
+    > p.hours {
+      font-family: var(--textFont);
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 1.2;
+    }
+    @include media-query($on-palm) {
+      > p.date {
+        font-size: 28px;
+      }
+      > p.subtitle {
+        font-size: 22px;
+      }
+      > p.hours {
+        font-size: 16px;
       }
     }
     .news {

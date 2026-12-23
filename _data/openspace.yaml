@@ -1,14 +1,35 @@
 es:
   title: "🚀 Pre-VLCTechFest: Open Space"
-  description: Antes de las conferencias, calienta motores el <strong>22 de mayo</strong> en un Open Space para hacer networking, conocer a la comunidad y llegar al gran día con compañía.
+  date: 22 de mayo
+  date_note: (Open Space)
+  location_label: Ubicación
+  location: UPV ETSINF
+  time_label: Hora
+  time: "18:00"
+  description_1: Antes de las conferencias, calienta motores con el Open Space
+  description_2: Ven a hacer networking, a conocer a la comunidad y llega al gran día con compañía
   button: Más información
 
 en:
   title: "🚀 Pre-VLCTechFest: Open Space"
-  description: Before the conferences, warm up on <strong>May 22nd</strong> at an Open Space to network, meet the community and arrive at the big day with new friends. (Event in Spanish)
+  date: May 22nd
+  date_note: (Open Space)
+  location_label: Location
+  location: UPV ETSINF
+  time_label: Time
+  time: "18:00"
+  description_1: Before the conferences, warm up at the Open Space
+  description_2: Come network, meet the community and arrive at the big day with new friends (Event in Spanish)
   button: More information
 
 ca:
   title: "🚀 Pre-VLCTechFest: Open Space"
-  description: Abans de les conferències, escalfa motors el <strong>22 de maig</strong> en un Open Space per fer networking, conèixer la comunitat i arribar al gran dia amb companyia. (Esdeveniment en castellà)
+  date: 22 de maig
+  date_note: (Open Space)
+  location_label: Ubicació
+  location: UPV ETSINF
+  time_label: Hora
+  time: "18:00"
+  description_1: Abans de les conferències, escalfa motors amb l'Open Space
+  description_2: Vine a fer networking, a conèixer la comunitat i arriba al gran dia amb companyia (Esdeveniment en castellà)
   button: Més informació

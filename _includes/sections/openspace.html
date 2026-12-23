@@ -3,7 +3,15 @@
   <div class="wrapper">
     <article>
       <h1>{{ openspace.title }}</h1>
-      <p>{{ openspace.description }}</p>
+      <p class="date"><strong>{{ openspace.date }}</strong> <span>{{ openspace.date_note }}</span></p>
+      <p class="details">
+        <strong>{{ openspace.location_label }}</strong> {{ openspace.location }}<br>
+        <strong>{{ openspace.time_label }}</strong> {{ openspace.time }}
+      </p>
+      <p>
+        {{ openspace.description_1 }}<br>
+        {{ openspace.description_2 }}
+      </p>
       <a class="button" href="{{ site.baseurl }}/es/openspace.html">
         {{ openspace.button }}
       </a>
