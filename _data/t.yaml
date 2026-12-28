@@ -60,6 +60,8 @@ es:
     date: 23 Mayo 2026
     hours: 09:00 - 20:00
     place: Las Naves
+    language: Elegir idioma
+    menu: Menú
   communities:
     title: Comunidades
     text: Estas son las comunidades que colaboran con la organización del evento. Si organizas una comunidad que no está en la lista y quieres colaborar escríbenos a hola@vlctechfest.org
@@ -167,6 +169,8 @@ en:
     date: May 23rd 2026
     hours: 09:00 - 20:00
     place: Las Naves
+    language: Choose language
+    menu: Menu
   communities:
     title: Communities
     text: These are the communities that collaborate with the organization of the event. If you organize a community that is not on the list and you want to collaborate write to hola@vlctechfest.org
@@ -273,6 +277,8 @@ ca:
     date: 23 Maig 2026
     hours: 09:00 - 20:00
     place: Las Naves
+    language: Tria idioma
+    menu: Menú
   communities:
     title: Comunitats
     text: Aquestes són les comunitats que col·laboren amb l'organització de l'esdeveniment. Si organitzes una comunitat que no està a la llista i vols col·laborar escriu-nos a hola@vlctechfest.org

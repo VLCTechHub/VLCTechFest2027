@@ -2,7 +2,6 @@
   <a class="header-logo" href="{%- if page.ref == 'index' -%}#top{%- else -%}{{ page.lang | prepend: '/' | append: '/' | prepend: site.baseurl }}{%- endif -%}" aria-label="VLCTechFest">
     {%- include logo-squares.svg -%}
   </a>
-  <div class="wrapper">
-    {%- include navigation.html -%}
-  </div>
+  {%- include navigation.html -%}
+  {%- include langs.html -%}
 </header>
