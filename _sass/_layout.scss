@@ -393,13 +393,17 @@ $body-font: "Instrument Sans", sans-serif;
       margin-top: 32px;
       text-align: center;
     }
+    // The festival logo on top. "by" and the organizer logo go below it.
     .main-logo {
       order: 1;
+      flex-wrap: wrap;
       gap: 12px;
       font-size: 12px;
 
       svg {
-        width: min(50vw, 200px);
+        // A full row for itself. The drawing stays centered in it.
+        width: 100%;
+        height: min(15.3vw, 61px);
       }
       img {
         width: min(25vw, 100px);
