@@ -581,6 +581,30 @@ $body-font: "Instrument Sans", sans-serif;
   }
 }
 
+/**
+ * Button to go back to the top, shown after the cover
+ */
+.back-to-top {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  background-color: $ink;
+  color: white;
+  cursor: pointer;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
 // v2
 
 @mixin sr-only {
