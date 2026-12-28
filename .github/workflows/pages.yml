@@ -1,0 +1,51 @@
+# Publishes the site to GitHub Pages.
+# In the repository settings, set Pages > Source to "GitHub Actions".
+name: pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    # Ruby 2.7.3 is not available on newer runners.
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "2.7.3"
+          bundler-cache: true
+      - id: pages
+        uses: actions/configure-pages@v5
+      # "_config.yml" has the production address. Replace it with the Pages address,
+      # so the redirects stay on the published site.
+      - run: |
+          echo 'url: "${{ steps.pages.outputs.origin }}"' > "$RUNNER_TEMP/pages.yml"
+          bundle exec jekyll build \
+            --config "_config.yml,$RUNNER_TEMP/pages.yml" \
+            --baseurl "${{ steps.pages.outputs.base_path }}"
+        env:
+          JEKYLL_ENV: production
+          JEKYLL_GITHUB_TOKEN: ${{ github.token }}
+      - uses: actions/upload-pages-artifact@v3
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-22.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

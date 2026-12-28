@@ -7,7 +7,7 @@
       <li class="{{ company.name | downcase | replace: ' ', '' |  }}">
         <a href="{{ company.link }}" target="_blank">
           <img
-            src="{{ site.path.company_images }}{{ company.image }}"
+            src="{{ site.path.company_images | append: company.image | relative_url }}"
             alt="{{ company.name }}"
             title="{{ site.data.t[page.lang].communities.logo_from }} {{
               company.name
@@ -24,7 +24,7 @@
       <li class="{{ company.name | downcase | replace: ' ', '' |  }}">
         <a href="{{ company.link }}" target="_blank">
           <img
-            src="{{ site.path.company_images }}{{ company.image }}"
+            src="{{ site.path.company_images | append: company.image | relative_url }}"
             alt="{{ company.name }}"
             title="{{ site.data.t[page.lang].communities.logo_from }} {{
               company.name
@@ -51,7 +51,7 @@
           <li>
             <a href="{{ company.link }}" target="_blank">
               <img
-                src="{{ site.path.company_images }}{{ company.image }}"
+                src="{{ site.path.company_images | append: company.image | relative_url }}"
                 alt="{{ company.name }}"
                 title="{{ site.data.t[page.lang].communities.logo_from }} {{
                   company.name
