@@ -539,13 +539,12 @@ $body-font: "Instrument Sans", sans-serif;
   // Narrow screens: the sections go behind a menu button, before the language.
   @include media-query($on-laptop) {
     height: 80px;
+    // The page background is black. Cover the 1px seam that some zoom levels
+    // leave between the header and the cover.
+    box-shadow: 0 1px 0 $sky;
 
     .header-logo {
-      top: 20px;
-
-      svg {
-        width: 68px;
-      }
+      display: none;
     }
 
     .languages {
