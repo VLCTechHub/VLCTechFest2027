@@ -56,10 +56,10 @@ es:
       link: "#location"
       label: Dónde es
   main:
-    subtitle: Un evento gratuito y de acceso libre
-    date: 23 Mayo 2026
-    hours: 09:00 - 20:00
-    place: Las Naves
+    title_1: Aprende, conecta
+    title_2: y comparte en
+    intro: Conferencias de tecnología
+    when: MAYO, LUGAR POR DEFINIR
     language: Elegir idioma
     menu: Menú
   communities:
@@ -165,10 +165,10 @@ en:
       link: "#location"
       label: Where is it
   main:
-    subtitle: Free event and free access
-    date: May 23rd 2026
-    hours: 09:00 - 20:00
-    place: Las Naves
+    title_1: Learn, connect
+    title_2: and share at
+    intro: Technology conferences
+    when: MAY, VENUE TBC
     language: Choose language
     menu: Menu
   communities:
@@ -273,10 +273,10 @@ ca:
       link: "#location"
       label: On és
   main:
-    subtitle: Un esdeveniment gratuït i d'accés lliure
-    date: 23 Maig 2026
-    hours: 09:00 - 20:00
-    place: Las Naves
+    title_1: Aprén, connecta
+    title_2: i comparteix en
+    intro: Conferències de tecnologia
+    when: MAIG, LLOC PER DEFINIR
     language: Tria idioma
     menu: Menú
   communities:
