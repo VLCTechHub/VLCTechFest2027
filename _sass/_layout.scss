@@ -408,6 +408,13 @@ $body-font: "Instrument Sans", sans-serif;
 /**
  * Header
  */
+// Menu links land below the sticky header.
+@include media-query-over($on-laptop) {
+  html {
+    scroll-padding-top: $header-height;
+  }
+}
+
 .site-header {
   position: relative;
   // Above the cover, so the language list stays visible
@@ -415,6 +422,13 @@ $body-font: "Instrument Sans", sans-serif;
   height: $header-height;
   background-color: $sky;
   font: 600 18px/1.2 $body-font;
+
+  // Wide screens: the menu stays at the top while the page scrolls.
+  @include media-query-over($on-laptop) {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
 
   a,
   a:visited {
