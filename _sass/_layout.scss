@@ -336,16 +336,29 @@ $body-font: "Instrument Sans", sans-serif;
     }
   }
 
+  // The festival logo, "BY" and the organizer logo, at half the width.
   .main-logo {
     position: absolute;
-    left: calc(50% + var(--u) * 323);
+    left: calc(50% + var(--u) * 232);
     top: calc(var(--u) * 678 - #{$header-height});
-    width: calc(var(--u) * 237);
-    line-height: 0;
+    width: calc(var(--u) * 420);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: calc(var(--u) * 14);
+    font: 600 calc(var(--u) * 14) / 1 $body-font;
 
     svg {
-      width: 100%;
+      width: calc(var(--u) * 237);
       height: auto;
+    }
+    img {
+      width: calc(var(--u) * 118.5);
+      height: auto;
+    }
+    // At the bottom of the space between the two logos
+    .main-logo__by {
+      align-self: flex-end;
     }
   }
 
@@ -382,7 +395,15 @@ $body-font: "Instrument Sans", sans-serif;
     }
     .main-logo {
       order: 1;
-      width: 200px;
+      gap: 12px;
+      font-size: 12px;
+
+      svg {
+        width: min(50vw, 200px);
+      }
+      img {
+        width: min(25vw, 100px);
+      }
     }
     .main-intro {
       order: 2;
