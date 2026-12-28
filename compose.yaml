@@ -1,0 +1,22 @@
+services:
+  site:
+    build: .
+    # Run as the host user, so the container does not create root files.
+    user: "1000:1000"
+    environment:
+      HOME: /tmp
+      # In "development", Jekyll replaces "url" with the address of the server.
+      JEKYLL_ENV: docker
+    # The build goes to /tmp/_site. The host "_site" folder stays untouched.
+    command: >
+      bundle exec jekyll serve
+      --host 0.0.0.0
+      --config _config.yml,_config.docker.yml
+      --destination /tmp/_site
+      --livereload
+    volumes:
+      - .:/srv
+    ports:
+      - "${PORT:-4000}:4000"
+      # The browser connects to this port to reload. Do not remap it.
+      - "35729:35729"

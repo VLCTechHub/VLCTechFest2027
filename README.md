@@ -14,13 +14,15 @@ bundle install
 bundle exec jekyll serve --watch
 ```
 
-If you rather use Docker, you can start a functional working environment by issuing:
+If you prefer Docker, run this command:
 
 ```bash
-docker run -it -v $(pwd):/srv -p 4000:4000 -w /srv ruby:2.7.3 bash
-bundle install
-bundle exec jekyll serve --host 0.0.0.0 --watch
+docker compose up --build
 ```
+
+Open http://localhost:4000. The browser reloads when you save a file.
+To use a different port, set `PORT`: `PORT=4001 docker compose up`.
+Restart the container after you change `_config.yml`.
 
 ## Multilingual Jekyll
 

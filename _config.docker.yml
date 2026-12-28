@@ -1,0 +1,3 @@
+# Local overrides for Docker Compose.
+# An empty "url" keeps the links on the local server, with any port.
+url: ""
